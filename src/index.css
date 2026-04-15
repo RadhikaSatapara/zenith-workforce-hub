@@ -1,0 +1,60 @@
+@import "tailwindcss";
+.MuiInputBase-input {
+    color: #374151 !important;
+  }
+  
+  .MuiInputBase-input::placeholder {
+    color: #9ca3af !important;
+    opacity: 1;
+  }
+
+  .MuiButton-root {
+    color: #fff !important;
+  }
+  
+  .MuiButton-contained {
+    background-color: #000 !important;
+  }
+  
+  .MuiButton-contained:hover {
+    background-color: #111 !important;
+  }
+  .MuiInputBase-input::placeholder {
+    color: #9ca3af !important;
+    opacity: 1;
+  }
+  
+  /* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+/* Autofill fix */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px white inset !important;
+  -webkit-text-fill-color: #374151 !important;
+  transition: background-color 9999s ease-in-out 0s;
+}
+body {
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .eye-btn.MuiButton-contained {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    min-width: auto !important;
+    padding: 0 !important;
+  }
+  
+  .eye-btn.MuiButton-contained:hover {
+    background-color: transparent !important;
+  }
+  
+  .eye-btn svg {
+    color: #6b7280; /* gray-500 */
+  }
+  
+  .eye-btn:hover svg {
+    color: #000; /* black on hover */
+  }
